@@ -11,6 +11,7 @@ spec:
     metadata:
       labels:
         app: bank-backend-deployment
+        namespace: banking-app
     spec:
       containers:
       - name: bank-backend-container
