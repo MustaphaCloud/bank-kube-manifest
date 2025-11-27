@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: frontend-banking-container
-        image: 324093103090.dkr.ecr.ca-central-1.amazonaws.com/bank-frontend:13
+        image: 324093103090.dkr.ecr.ca-central-1.amazonaws.com/bank-frontend:14
         ports:
         - containerPort: 3000
         env:
