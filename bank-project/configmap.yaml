@@ -7,4 +7,4 @@ data:
   DB_HOST: "production-mysql-db.cdko68sqk1rg.ca-central-1.rds.amazonaws.com" #endpoint of the RDS instance
   DB_PORT: "3306"
   DB_NAME: "online_banking_system"
-  REACT_APP_API_URL: http://backend-service:8080
+  REACT_APP_API_URL: http://bank-backend-service:8080
